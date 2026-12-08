@@ -110,11 +110,11 @@ It can be used for generating anime-style face images without training the model
 
 ## 📊 Training Results
 
-The DCGAN model was trained over multiple epochs to learn the visual patterns and features of anime faces. During training, the Generator progressively learned to produce realistic anime-style faces, while the Discriminator learned to distinguish between real and generated images.
+The DCGAN model was trained over multiple epochs to learn the visual patterns and features of anime faces. During training, the Generator progressively learned to produce anime-style faces, while the Discriminator learned to distinguish between real and generated images.
 
 ### 📈 Training Loss Visualization
 
-The following graph shows the Generator and Discriminator loss during the training process.
+The following graph shows the Generator and Discriminator loss during training.
 
 \<p align="center">   \<img src="dcgan_output/training_loss.png" width="700" alt="DCGAN Training Loss Graph"> \</p>
 
@@ -127,30 +127,26 @@ The following results demonstrate the image generation process at different stag
 ### 🔹 Epoch 1 – Initial Generation
 
 \<p align="center">
-&#x20; \<img src="generated_images/epoch_001.png" width="500" alt="Anime faces generated at Epoch 1">
+&#x20; \<img src="generated_images/epoch_001.png" width="500" alt="Anime Faces Epoch 1">
 \</p>
 
 ### 🔹 Epoch 5 – Intermediate Generation
 
-\<p align="center">   \<img src="generated_images/epoch_005.png" width="500" alt="Anime faces generated at Epoch 5"> \</p>
+\<p align="center">   \<img src="generated_images/epoch_005.png" width="500" alt="Anime Faces Epoch 5"> \</p>
 
 ### 🔹 Epoch 10 – Later Generation
 
 \<p align="center">
-&#x20; \<img src="generated_images/epoch_010.png" width="500" alt="Anime faces generated at Epoch 10">
+&#x20; \<img src="generated_images/epoch_010.png" width="500" alt="Anime Faces Epoch 10">
 \</p>
 
 ---
 
 ## ✨ Newly Generated Anime Faces
 
-After training, the Generator can produce new anime-style faces using random noise as input.
+After training, the Generator produces new anime-style faces using random noise as input.
 
-These images demonstrate the model's ability to generate different anime face variations based on the patterns learned during training.
-
-\<p align="center">
-&#x20; \<img src="dcgan_output/new_faces/1796554490044409100/grid.png" width="650" alt="Newly Generated Anime Faces">
-\</p>
+\<p align="center">   \<img src="dcgan_output/new_faces/1796554490044409100/grid.png" width="650" alt="Newly Generated Anime Faces"> \</p>
 
 ---
 
@@ -158,10 +154,11 @@ These images demonstrate the model's ability to generate different anime face va
 
 - Implemented a Deep Convolutional Generative Adversarial Network (DCGAN).
 - Trained Generator and Discriminator networks adversarially.
-- Generated anime-style face images across multiple training epochs.
-- Saved training loss visualization.
+- Generated anime-style faces across multiple epochs.
+- Visualized training loss.
 - Generated new anime faces using the trained Generator.
 - Saved the trained model in Keras format.
+
 
 
 ## 🚀 Future Improvements
