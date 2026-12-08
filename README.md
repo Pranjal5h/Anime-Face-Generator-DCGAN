@@ -143,21 +143,22 @@ After training, the Generator produces new anime-style faces using random noise 
 
 ![New Anime Faces](generated_images/New_Anime_faces.png)
 ---
+
 ## 🎨 Generated Anime Faces Across Training Epochs
 
 The following results demonstrate the image generation process at different stages of DCGAN training.
 
 ### 🔹 Epoch 1 – Initial Generation
 
-\<p align="center">   \<img src="generated_images/epoch_001.png" width="300" alt="Epoch 1"> \</p>
+<img src="generated_images/epoch_001.png" width="200" alt="Epoch 1">
 
 ### 🔹 Epoch 5 – Intermediate Generation
 
-\<p align="center">   \<img src="generated_images/epoch_005.png" width="300" alt="Epoch 5"> \</p>
+<img src="generated_images/epoch_005.png" width="200" alt="Epoch 5">
 
 ### 🔹 Epoch 10 – Later Generation
 
-\<p align="center">   \<img src="generated_images/epoch_010.png" width="300" alt="Epoch 10"> \</p>
+<img src="generated_images/epoch_010.png" width="200" alt="Epoch 10">
 
 ---
 
@@ -165,9 +166,7 @@ The following results demonstrate the image generation process at different stag
 
 After training, the Generator produces new anime-style faces using random noise as input.
 
-\<p align="center">
-&#x20; \<img src="generated_images/New_Anime_faces.png" width="400" alt="New Anime Faces">
-\</p>
+<img src="generated_images/New_Anime_faces.png" width="250" alt="New Anime Faces">
 
 ---
 
