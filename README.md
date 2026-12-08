@@ -116,7 +116,7 @@ The DCGAN model was trained over multiple epochs to learn the visual patterns an
 
 The following graph shows the Generator and Discriminator loss during training.
 
-\<p align="center">   \<img src="dcgan_output/training_loss.png" width="700" alt="DCGAN Training Loss Graph"> \</p>
+![Training Loss](generated_images/Training_Loss.png)
 
 ---
 
@@ -126,28 +126,22 @@ The following results demonstrate the image generation process at different stag
 
 ### 🔹 Epoch 1 – Initial Generation
 
-\<p align="center">
-&#x20; \<img src="generated_images/epoch_001.png" width="500" alt="Anime Faces Epoch 1">
-\</p>
+![Epoch 1](generated_images/epoch_001.png)
 
 ### 🔹 Epoch 5 – Intermediate Generation
 
-\<p align="center">   \<img src="generated_images/epoch_005.png" width="500" alt="Anime Faces Epoch 5"> \</p>
+![Epoch 5](generated_images/epoch_005.png)
 
 ### 🔹 Epoch 10 – Later Generation
 
-\<p align="center">
-&#x20; \<img src="generated_images/epoch_010.png" width="500" alt="Anime Faces Epoch 10">
-\</p>
-
+![Epoch 10](generated_images/epoch_010.png)
 ---
 
 ## ✨ Newly Generated Anime Faces
 
 After training, the Generator produces new anime-style faces using random noise as input.
 
-\<p align="center">   \<img src="dcgan_output/new_faces/1796554490044409100/grid.png" width="650" alt="Newly Generated Anime Faces"> \</p>
-
+![New Anime Faces](generated_images/New_Anime_faces.png)
 ---
 
 ## 📌 Results Summary
